@@ -1,0 +1,9 @@
+/home/luolintao/0_Github/13-A.baumannii/3-fastANI/data/GCF_008632635.1.fasta	/home/luolintao/5-AB-Baoman/1-Assemble/ERR1947032.fasta	97.8196	1138	1326
+/home/luolintao/0_Github/13-A.baumannii/3-fastANI/data/GCF_008632635.1.fasta	/home/luolintao/5-AB-Baoman/1-Assemble/ERR1946991.fasta	97.7906	1148	1326
+/home/luolintao/0_Github/13-A.baumannii/3-fastANI/data/GCF_008632635.1.fasta	/home/luolintao/5-AB-Baoman/1-Assemble/ERR1946999.fasta	97.7906	1142	1326
+/home/luolintao/0_Github/13-A.baumannii/3-fastANI/data/GCF_008632635.1.fasta	/home/luolintao/5-AB-Baoman/1-Assemble/ERR1947041.fasta	97.7513	1149	1326
+/home/luolintao/0_Github/13-A.baumannii/3-fastANI/data/GCF_008632635.1.fasta	/home/luolintao/5-AB-Baoman/1-Assemble/ERR2455382.fasta	97.7411	1130	1326
+/home/luolintao/0_Github/13-A.baumannii/3-fastANI/data/GCF_008632635.1.fasta	/home/luolintao/5-AB-Baoman/1-Assemble/ERR2455427.fasta	97.7324	1146	1326
+/home/luolintao/0_Github/13-A.baumannii/3-fastANI/data/GCF_008632635.1.fasta	/home/luolintao/5-AB-Baoman/1-Assemble/ERR2455396.fasta	97.705	1140	1326
+/home/luolintao/0_Github/13-A.baumannii/3-fastANI/data/GCF_008632635.1.fasta	/home/luolintao/5-AB-Baoman/1-Assemble/ERR2455414.fasta	97.6575	1160	1326
+/home/luolintao/0_Github/13-A.baumannii/3-fastANI/data/GCF_008632635.1.fasta	/home/luolintao/5-AB-Baoman/1-Assemble/ERR1947019.fasta	79.9847	481	1326
